@@ -13,13 +13,20 @@ import { readFile, writeFile } from "node:fs/promises";
 const PUBLIC_ROOT = "https://hfu.github.io/layers-martin/";
 const root = (process.argv[2] ?? PUBLIC_ROOT).replace(/\/?$/, "/");
 
+/** GitHub Pages が一時的な 503 を返すことがある(2026-11-30 と 2026-12-07 の定期実行がこれで落ちた)。5xx と 429 と通信エラーは間隔をあけて再試行し、それ以外の 4xx は即座に失敗させる。 */
+async function fetchText(url: string): Promise<string> {
+  const delays = [1000, 3000, 9000];
+  for (let attempt = 0; ; attempt++) {
+    const r = await fetch(url).catch(() => null);
+    if (r?.ok) return r.text();
+    if (r && r.status < 500 && r.status !== 429) throw new Error(`${url}: ${r.status}`);
+    if (attempt >= delays.length) throw new Error(`${url}: ${r ? r.status : "network error"}`);
+    await new Promise((resolve) => setTimeout(resolve, delays[attempt]));
+  }
+}
+
 async function load(name: string): Promise<{ text: string; json: any }> {
-  const text = root.startsWith("http")
-    ? await fetch(root + name).then((r) => {
-        if (!r.ok) throw new Error(`${root}${name}: ${r.status}`);
-        return r.text();
-      })
-    : await readFile(root + name, "utf8");
+  const text = root.startsWith("http") ? await fetchText(root + name) : await readFile(root + name, "utf8");
   return { text, json: JSON.parse(text) };
 }
 
