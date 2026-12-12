@@ -1,5 +1,39 @@
-# chigent 索引 S15 — 災害伝承・避難場所等、年代別の写真、正射画像、令和8年(2026年)8月27日からの大雨、令和8年(2026年)台風第25号、令和8年(2026年)熊本地震
+# chigent 索引 S15 — 近年の災害 > 火山 > 霧島山；災害伝承・避難場所等、年代別の写真、正射画像、令和8年(2026年)8月27日からの大雨、令和8年(2026年)台風第25号
 # ID | タイトル | z=ズーム範囲 c=公開位置の中心(緯度,経度,ズーム) b=範囲(西,南,東,北) v=ベクトルタイル g=グループ
+## 近年の災害 > 火山 > 霧島山
+20180309_kazantaisaku_kirishima | 火山災害対策用図（新燃岳周辺） | z2-18
+20180309_sekisyokurittai_kirishima | 赤色立体地図（新燃岳周辺） | z2-18
+20180419kirishima_0420naname | 斜め写真（えびの高原（硫黄山）） | v
+_vlcd_2018-6 | 火山土地条件図「霧島山」 | v
+## 近年の災害 > 火山 > 霧島山 > SAR解析結果(ALOS-2)
+change_region_20180306_2330 | ┗コメント | v
+change_region_20180307_1200 | ┗コメント | v
+change_region_20180309_0000 | ┗コメント | v
+change_region_20180309_1204 | ┗コメント | v
+change_region_20180312_1306 | ┗コメント | v
+change_region_20180314_1211 | ┗コメント | v
+change_region_20180315_2323 | ┗コメント | v
+change_region_20180321_1300 | ┗コメント | v
+urgent_volcano_kirishimayama20150819_20160302 | ┗コメント | v
+urgent_volcano_kirishimayama20150921_20151130 | ┗コメント | v
+urgent_volcano_kirishimayama20151106_20160212 | ┗コメント | v
+urgent_volcano_kirishimayama20151223_20160302 | ┗コメント | v
+urgent_volcano_kirishimayama20160208_20160307 | ┗コメント | v
+urgent_volcano_kirishimayama20160302_20160330 | ┗コメント | v
+## 近年の災害 > 火山 > 霧島山 > SAR解析結果(ALOS-2) > 参考情報 > 硫黄山
+urgent_volcano_ioyama_erupted_position | 4月19日の噴火概略位置 | v
+## 近年の災害 > 火山 > 霧島山 > 航空機SAR（えびの高原（硫黄山））
+20180419kirishima_apsar180226nesw | 2018/2/26観測（北東から観測した画像) | z10-18
+20180419kirishima_apsar180226swne | 2018/2/26観測（南西から観測した画像) | z10-18
+20180419kirishima_apsar180420nesw | 2018/4/20観測（北東から観測した画像) | z10-18
+20180419kirishima_apsar180420swne | 2018/4/20観測（南西から観測した画像) | z10-18
+## 近年の災害 > 火山 > 霧島山 > 航空機SAR（新燃岳）
+20171011kirishima_apsar141105ew | 2014/11/5観測（東から西） | z10-18
+20171011kirishima_apsar141105we | 2014/11/5観測（西から東） | z10-18
+20171011kirishima_apsar171012ew | 2017/10/12観測（東から西) | z10-18
+20171011kirishima_apsar171012we | 2017/10/12観測（西から東) | z10-18
+20180328kirishima_apsar180327ew | 2018/3/27観測（東から西) | z10-18
+20180328kirishima_apsar180327we | 2018/3/27観測（西から東) | z10-18
 ## 災害伝承・避難場所等
 shinsaidenshoushisetsu | 震災伝承施設（東北地整） | c38.7091,141.3556,8 v
 ## 災害伝承・避難場所等 > 四国の防災風土資源マップ（四国防災共同教育センター提供）
@@ -121,49 +155,3 @@ toho4 | 2013年9月～2013年12月 | z5-18
 20260924typhoon25_kitainbanuma_0924dansaizu | 北印旛沼(令和8年9月24日14時時点) | z5-16 c35.8059,140.2665,14
 20260924typhoon25_kitainbanuma_0925dansaizu | 北印旛沼(令和8年9月25日11時時点) | z5-16 c35.8059,140.2665,14
 20260924typhoon25_kitainbanuma_1001dansaizu | 北印旛沼(令和8年10月1日16時時点) | z5-16 c35.8059,140.2665,14
-## 令和8年(2026年)熊本地震 > 垂直写真 > 八代地区
-20260729kumamoto_yatsushiro_0729suichoku | 八代地区（7/29撮影） | c32.4455,130.5842,12 v
-## 令和8年(2026年)熊本地震 > 垂直写真 > 熊本県央地区
-20260729kumamoto_kumamotokeno_0812suichoku | 熊本県央地区（8/12撮影） | c32.6272,130.8891,12 v
-## 令和8年(2026年)熊本地震 > 垂直写真 > 熊本１地区
-20260729kumamoto_kumamoto1_0729suichoku_sokuho | 熊本１地区（7/29撮影） | c32.8405,130.7552,12 v
-20260729kumamoto_kumamoto1_0803suichoku | 熊本１地区（8/3撮影） | c32.8404,130.7552,12 v
-## 令和8年(2026年)熊本地震 > 垂直写真 > 熊本２地区
-20260729kumamoto_kumamoto2_0729suichoku_sokuho | 熊本２地区（7/29撮影） | c32.7541,130.7328,12 v
-20260729kumamoto_kumamoto2_0802suichoku_sokuho | 熊本２地区（8/2撮影） | c32.7535,130.7339,12 v
-## 令和8年(2026年)熊本地震 > 垂直写真 > 熊本３地区
-20260729kumamoto_kumamoto3_0729suichoku_sokuho | 熊本３地区（7/29撮影） | c32.7135,130.7064,12 v
-20260729kumamoto_kumamoto3_0730suichoku_sokuho | 熊本３地区（7/30撮影） | c32.6826,130.6813,12 v
-20260729kumamoto_kumamoto3_0731suichoku_sokuho | 熊本３地区（7/31撮影） | c32.6824,130.6813,12 v
-20260729kumamoto_kumamoto3_0801suichoku | 熊本３地区（8/1撮影） | c32.6824,130.6813,12 v
-## 令和8年(2026年)熊本地震 > 垂直写真 > 熊本４地区
-20260729kumamoto_kumamoto4_0730suichoku_sokuho | 熊本４地区（7/30撮影） | c32.6045,130.6582,12 v
-## 令和8年(2026年)熊本地震 > 垂直写真（速報） > 八代地区
-20260729kumamoto_yatsushiro_0729suichoku_sokuho | 八代地区（7/29撮影） | c32.4453,130.5842,12 v
-## 令和8年(2026年)熊本地震 > 垂直写真（速報） > 熊本県央地区
-20260729kumamoto_kumamotokeno_0812suichoku_sokuho | 熊本県央地区（8/12撮影） | c32.6272,130.8891,12 v
-## 令和8年(2026年)熊本地震 > 斜め写真 > 八代地区
-20260729kumamoto_yatsushiro_0729naname | 八代地区（7/29撮影） | c32.4453,130.5842,12 v
-## 令和8年(2026年)熊本地震 > 斜め写真 > 熊本４地区
-20260729kumamoto_kumamoto4_0729naname | 熊本４地区（7/29撮影） | c32.5937,130.6322,12 v
-## 令和8年(2026年)熊本地震 > 斜面崩壊・堆積分布データ
-20260729kumamoto_syamenhouka_taiseki_kumamoto1 | 斜面崩壊・堆積分布データ（熊本１地区） | v
-20260729kumamoto_syamenhoukai_dosekiryu_taiseki_yatsushiro | 斜面崩壊・堆積分布データ（八代地区） | v
-20260729kumamoto_syamenhoukai_taiseki_kumamoto2 | 斜面崩壊・堆積分布データ（熊本２地区） | v
-20260729kumamoto_syamenhoukai_taiseki_kumamoto3 | 斜面崩壊・堆積分布データ（熊本３地区） | v
-20260729kumamoto_syamenhoukai_taiseki_kumamoto4 | 斜面崩壊・堆積分布データ（熊本４地区） | v
-20260729kumamoto_syamenhoukai_taiseki_kumamotokeno | 斜面崩壊・堆積分布データ（熊本県央地区） | v
-## 令和8年(2026年)熊本地震 > 正射画像 > 八代地区
-20260729kumamoto_yatsushiro_0729do | 八代地区（7/29撮影） | z10-18 c32.4453,130.5842,12
-## 令和8年(2026年)熊本地震 > 正射画像 > 熊本１地区
-20260729kumamoto_kumamoto1_0803do | 熊本１地区（8/3撮影） | z10-18 c32.8405,130.7552,12
-## 令和8年(2026年)熊本地震 > 正射画像 > 熊本２地区
-20260729kumamoto_kumamoto2_0729_0802do | 熊本２地区（7/29、8/2撮影） | z10-18 c32.7541,130.7328,12
-## 令和8年(2026年)熊本地震 > 正射画像 > 熊本３地区
-20260729kumamoto_kumamoto3_0731_0801do | 熊本３地区（7/31、8/1撮影） | z10-18 c32.6876,130.7023,12
-## 令和8年(2026年)熊本地震 > 正射画像 > 熊本４地区
-20260729kumamoto_kumamoto4_0730do | 熊本４地区（7/30撮影） | z10-18 c32.6045,130.6582,12
-## 令和8年(2026年)熊本地震 > 正射画像（速報） > 八代地区
-20260729kumamoto_yatsushiro_0729do_sokuho | 八代地区（7/29撮影） | z10-18 c32.4453,130.5842,12
-## 令和8年(2026年)熊本地震 > 正射画像（速報） > 熊本県央地区
-20260729kumamoto_kumamotokeno_0812do_sokuho | 熊本県央地区（8/12撮影） | z10-18 c32.6272,130.8891,12

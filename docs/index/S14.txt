@@ -1,5 +1,27 @@
-# chigent 索引 S14 — 近年の災害 > 火山 > {草津白根山、西之島付近、阿蘇山、霧島山}
+# chigent 索引 S14 — 近年の災害 > 火山 > {箱根山、草津白根山、西之島付近、阿蘇山}
 # ID | タイトル | z=ズーム範囲 c=公開位置の中心(緯度,経度,ズーム) b=範囲(西,南,東,北) v=ベクトルタイル g=グループ
+## 近年の災害 > 火山 > 箱根山 > SAR解析結果(ALOS-2)
+hakoneyama20141019_20150507 | ┗コメント | v
+hakoneyama20150301_20150510 | ┗コメント | v
+hakoneyama20150417_20150515 | ┗コメント | v
+hakoneyama20150507_20150521 | ┗コメント | v
+hakoneyama20150510_20150524 | ┗コメント | v
+hakoneyama20150515-20150710 | ┗コメント | v
+hakoneyama20150521_20150604 | ┗コメント | v
+hakoneyama20150524_20150607 | ┗コメント | v
+hakoneyama20150528_20150806 | ┗コメント | v
+hakoneyama20150604-20150618 | ┗コメント | v
+hakoneyama20150607_20150705 | ┗コメント | v
+hakoneyama20150618-20150702 | ┗コメント | v
+hakoneyama20150702_20150716 | ┗コメント | v
+hakoneyama20150702_20150827 | ┗コメント | v
+hakoneyama20150710_20150724 | ┗コメント | v
+hakoneyama20150716_20150827 | ┗コメント | v
+hakoneyama20150806_20150820 | ┗コメント | v
+hakoneyama20150827_20151022 | ┗コメント | v
+urgent_volcano_hakoneyama_kml | ┗コメント | v
+## 近年の災害 > 火山 > 箱根山 > 火山基本図・火山基本図データ
+vbm_19hakoneyama_csr | 火山基本図「箱根山」（陰影段彩） | z8-17
 ## 近年の災害 > 火山 > 草津白根山
 20180130_kusatsushiranesan_sekishokurittai | 平成30年1月23日噴火前の赤色立体地図（本白根山周辺） | z3-18
 20180226_kusatsushiranesan_suiteikakouichi | 推定火口位置（平成30年1月23日噴火）及び推定小火口位置（過去の噴火） | v
@@ -129,37 +151,3 @@ _vlcd_2018-2 | 火山土地条件図「阿蘇山」 | v
 ## 近年の災害 > 火山 > 阿蘇山 > SAR解析結果(ALOS-2)
 asosan20150223_20150907 | ┗コメント | v
 asosan20150706_20150914 | ┗コメント | v
-## 近年の災害 > 火山 > 霧島山
-20180309_kazantaisaku_kirishima | 火山災害対策用図（新燃岳周辺） | z2-18
-20180309_sekisyokurittai_kirishima | 赤色立体地図（新燃岳周辺） | z2-18
-20180419kirishima_0420naname | 斜め写真（えびの高原（硫黄山）） | v
-_vlcd_2018-6 | 火山土地条件図「霧島山」 | v
-## 近年の災害 > 火山 > 霧島山 > SAR解析結果(ALOS-2)
-change_region_20180306_2330 | ┗コメント | v
-change_region_20180307_1200 | ┗コメント | v
-change_region_20180309_0000 | ┗コメント | v
-change_region_20180309_1204 | ┗コメント | v
-change_region_20180312_1306 | ┗コメント | v
-change_region_20180314_1211 | ┗コメント | v
-change_region_20180315_2323 | ┗コメント | v
-change_region_20180321_1300 | ┗コメント | v
-urgent_volcano_kirishimayama20150819_20160302 | ┗コメント | v
-urgent_volcano_kirishimayama20150921_20151130 | ┗コメント | v
-urgent_volcano_kirishimayama20151106_20160212 | ┗コメント | v
-urgent_volcano_kirishimayama20151223_20160302 | ┗コメント | v
-urgent_volcano_kirishimayama20160208_20160307 | ┗コメント | v
-urgent_volcano_kirishimayama20160302_20160330 | ┗コメント | v
-## 近年の災害 > 火山 > 霧島山 > SAR解析結果(ALOS-2) > 参考情報 > 硫黄山
-urgent_volcano_ioyama_erupted_position | 4月19日の噴火概略位置 | v
-## 近年の災害 > 火山 > 霧島山 > 航空機SAR（えびの高原（硫黄山））
-20180419kirishima_apsar180226nesw | 2018/2/26観測（北東から観測した画像) | z10-18
-20180419kirishima_apsar180226swne | 2018/2/26観測（南西から観測した画像) | z10-18
-20180419kirishima_apsar180420nesw | 2018/4/20観測（北東から観測した画像) | z10-18
-20180419kirishima_apsar180420swne | 2018/4/20観測（南西から観測した画像) | z10-18
-## 近年の災害 > 火山 > 霧島山 > 航空機SAR（新燃岳）
-20171011kirishima_apsar141105ew | 2014/11/5観測（東から西） | z10-18
-20171011kirishima_apsar141105we | 2014/11/5観測（西から東） | z10-18
-20171011kirishima_apsar171012ew | 2017/10/12観測（東から西) | z10-18
-20171011kirishima_apsar171012we | 2017/10/12観測（西から東) | z10-18
-20180328kirishima_apsar180327ew | 2018/3/27観測（東から西) | z10-18
-20180328kirishima_apsar180327we | 2018/3/27観測（西から東) | z10-18

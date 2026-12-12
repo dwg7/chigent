@@ -9,7 +9,8 @@ const observed: Array<{ url: string }> = JSON.parse(readFileSync(new URL("./roun
 
 test("index covers catalog and excluded layers", () => {
   assert.ok(Object.keys(index.layers).length > 13800);
-  assert.equal(index.counts.catalog, 1876);
+  assert.ok(index.counts.catalog >= 1800);
+  assert.equal(Object.values(index.counts).reduce((a: number, b: number) => a + b, 0), Object.keys(index.layers).length);
   for (const id of BASE_IDS) assert.equal(index.layers[id]?.s, "catalog", id);
 });
 

@@ -1,5 +1,51 @@
-# chigent 索引 S16 — 基準点・地磁気・地殻変動；その他 > {ベクトルタイル提供実験、世界の土地被覆、他機関の情報}；その他 > 他機関の情報 > {みなとオアシス（港湾局)、人口動態データ（国土政策局）、各種空域情報（国土交通省航空局）、地質図（産総研地質調査総合センター）}
+# chigent 索引 S16 — 令和8年(2026年)熊本地震、基準点・地磁気・地殻変動；その他 > {ベクトルタイル提供実験、世界の土地被覆、他機関の情報}
 # ID | タイトル | z=ズーム範囲 c=公開位置の中心(緯度,経度,ズーム) b=範囲(西,南,東,北) v=ベクトルタイル g=グループ
+## 令和8年(2026年)熊本地震 > 垂直写真 > 八代地区
+20260729kumamoto_yatsushiro_0729suichoku | 八代地区（7/29撮影） | c32.4455,130.5842,12 v
+## 令和8年(2026年)熊本地震 > 垂直写真 > 熊本県央地区
+20260729kumamoto_kumamotokeno_0812suichoku | 熊本県央地区（8/12撮影） | c32.6272,130.8891,12 v
+## 令和8年(2026年)熊本地震 > 垂直写真 > 熊本１地区
+20260729kumamoto_kumamoto1_0729suichoku_sokuho | 熊本１地区（7/29撮影） | c32.8405,130.7552,12 v
+20260729kumamoto_kumamoto1_0803suichoku | 熊本１地区（8/3撮影） | c32.8404,130.7552,12 v
+## 令和8年(2026年)熊本地震 > 垂直写真 > 熊本２地区
+20260729kumamoto_kumamoto2_0729suichoku_sokuho | 熊本２地区（7/29撮影） | c32.7541,130.7328,12 v
+20260729kumamoto_kumamoto2_0802suichoku_sokuho | 熊本２地区（8/2撮影） | c32.7535,130.7339,12 v
+## 令和8年(2026年)熊本地震 > 垂直写真 > 熊本３地区
+20260729kumamoto_kumamoto3_0729suichoku_sokuho | 熊本３地区（7/29撮影） | c32.7135,130.7064,12 v
+20260729kumamoto_kumamoto3_0730suichoku_sokuho | 熊本３地区（7/30撮影） | c32.6826,130.6813,12 v
+20260729kumamoto_kumamoto3_0731suichoku_sokuho | 熊本３地区（7/31撮影） | c32.6824,130.6813,12 v
+20260729kumamoto_kumamoto3_0801suichoku | 熊本３地区（8/1撮影） | c32.6824,130.6813,12 v
+## 令和8年(2026年)熊本地震 > 垂直写真 > 熊本４地区
+20260729kumamoto_kumamoto4_0730suichoku_sokuho | 熊本４地区（7/30撮影） | c32.6045,130.6582,12 v
+## 令和8年(2026年)熊本地震 > 垂直写真（速報） > 八代地区
+20260729kumamoto_yatsushiro_0729suichoku_sokuho | 八代地区（7/29撮影） | c32.4453,130.5842,12 v
+## 令和8年(2026年)熊本地震 > 垂直写真（速報） > 熊本県央地区
+20260729kumamoto_kumamotokeno_0812suichoku_sokuho | 熊本県央地区（8/12撮影） | c32.6272,130.8891,12 v
+## 令和8年(2026年)熊本地震 > 斜め写真 > 八代地区
+20260729kumamoto_yatsushiro_0729naname | 八代地区（7/29撮影） | c32.4453,130.5842,12 v
+## 令和8年(2026年)熊本地震 > 斜め写真 > 熊本４地区
+20260729kumamoto_kumamoto4_0729naname | 熊本４地区（7/29撮影） | c32.5937,130.6322,12 v
+## 令和8年(2026年)熊本地震 > 斜面崩壊・堆積分布データ
+20260729kumamoto_syamenhouka_taiseki_kumamoto1 | 斜面崩壊・堆積分布データ（熊本１地区） | v
+20260729kumamoto_syamenhoukai_dosekiryu_taiseki_yatsushiro | 斜面崩壊・堆積分布データ（八代地区） | v
+20260729kumamoto_syamenhoukai_taiseki_kumamoto2 | 斜面崩壊・堆積分布データ（熊本２地区） | v
+20260729kumamoto_syamenhoukai_taiseki_kumamoto3 | 斜面崩壊・堆積分布データ（熊本３地区） | v
+20260729kumamoto_syamenhoukai_taiseki_kumamoto4 | 斜面崩壊・堆積分布データ（熊本４地区） | v
+20260729kumamoto_syamenhoukai_taiseki_kumamotokeno | 斜面崩壊・堆積分布データ（熊本県央地区） | v
+## 令和8年(2026年)熊本地震 > 正射画像 > 八代地区
+20260729kumamoto_yatsushiro_0729do | 八代地区（7/29撮影） | z10-18 c32.4453,130.5842,12
+## 令和8年(2026年)熊本地震 > 正射画像 > 熊本１地区
+20260729kumamoto_kumamoto1_0803do | 熊本１地区（8/3撮影） | z10-18 c32.8405,130.7552,12
+## 令和8年(2026年)熊本地震 > 正射画像 > 熊本２地区
+20260729kumamoto_kumamoto2_0729_0802do | 熊本２地区（7/29、8/2撮影） | z10-18 c32.7541,130.7328,12
+## 令和8年(2026年)熊本地震 > 正射画像 > 熊本３地区
+20260729kumamoto_kumamoto3_0731_0801do | 熊本３地区（7/31、8/1撮影） | z10-18 c32.6876,130.7023,12
+## 令和8年(2026年)熊本地震 > 正射画像 > 熊本４地区
+20260729kumamoto_kumamoto4_0730do | 熊本４地区（7/30撮影） | z10-18 c32.6045,130.6582,12
+## 令和8年(2026年)熊本地震 > 正射画像（速報） > 八代地区
+20260729kumamoto_yatsushiro_0729do_sokuho | 八代地区（7/29撮影） | z10-18 c32.4453,130.5842,12
+## 令和8年(2026年)熊本地震 > 正射画像（速報） > 熊本県央地区
+20260729kumamoto_kumamotokeno_0812do_sokuho | 熊本県央地区（8/12撮影） | z10-18 c32.6272,130.8891,12
 ## 基準点・地磁気・地殻変動
 cp | 基準点 | v
 regmos | REGMOS等 | v
@@ -99,16 +145,3 @@ kunijiban | 地盤情報（KuniJiban） | v
 landslide | 地すべり地形分布図日本全国版（防災科学技術研究所） | z5-15
 minato | みなとオアシス（港湾局) | g
 population | 地域メッシュ統計 人口（総務省統計局） | v
-## その他 > 他機関の情報 > みなとオアシス（港湾局)
-minato_icon | みなとオアシス（港湾局） | v
-minato_polygon | みなとオアシス（港湾局） | v
-## その他 > 他機関の情報 > 人口動態データ（国土政策局）
-jinkodotai_jinko_sabun1995_2015 | 人口増減数（1995年～2015年） | z12-17
-## その他 > 他機関の情報 > 各種空域情報（国土交通省航空局）
-kokuarea | 空港等の周辺空域 | v
-kokuarea_kanseikentou | 管制圏・情報圏 | v
-kokuarea_minkankunren | 民間訓練試験空域 | v
-kokuarea_shinnyuukanseiku | 進入管制区 | v
-kokuarea_tokubetsukanseiku | 特別管制区 | v
-## その他 > 他機関の情報 > 地質図（産総研地質調査総合センター）
-gsjGeomap_seamless200k_v2 | 20万分の1日本シームレス地質図V2 | z3-13
