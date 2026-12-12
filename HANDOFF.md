@@ -71,3 +71,10 @@ chigent = 問いに対して地理院地図の URL を返すエージェント�
 - **genkan(2026-10-24、D-028)**: 契約(`#z/lat/lon/&b=..&l=a,b`)と中継ページを試作。公開: `/chigent/genkan/`。サブエージェント 14/14。次は実機(Copilot・源内)での、フラグメントの生存率・フレーム・転送の確認(ユーザー)。`prompt/genkan.md` の複製のずれに注意。
 - **実機測定の手順書(2026-10-26)**: `docs/field-test.md`(能力の確認 C1〜C12、リンクの生存、採点、判断の物差し)と `scripts/field-sheet.ts`(記録表)。結果は `data/field/<日付>-<環境>-<プロンプト>/` に保存して `collect-answers.ts` + `grade.ts` にかける。測定はユーザーが行う(2026-11)。
 - **プロンプトの生成(2026-10-31、D-029)**: 元は `prompt/src/prompt.md`、`node scripts/build-prompts.ts` で `prompt/chigent.md` と `prompt/genkan.md` を作る。直すのは元だけ。生成物は元とバイト単位で一致を確認済み。
+
+## 再開時の状態(2026-12-12)
+
+- 前回(2026-10-31)以降、`main` には PR #3(藤村さん作。`build-layer-index.ts` の取得を 5xx/429 で再試行)だけが入った。TRACKS は更新あり。open の issue は無い。
+- **週次更新(`update-index`)は 2026-11-02 から 7 回連続で失敗している。** 原因は 2 つ: (1) layers-martin への取得が一時的に 503(11/2、12/7。PR #3 で対処済み)。(2) **11/23 はテストの失敗**: `tests/layers.test.ts` の `assert.equal(index.counts.catalog, 1876)` が固定値で、層が 1 件増えると落ちる(`npm test` が PR 作成より前に走るので、PR が作られず、索引が更新されない)。リポジトリの `data/layers-index.json` は 13,840 件のまま、実際の layers-martin は 13,875 件(PR #3 の本文)。
+- **次にやること(未着手)**: (a) その固定値を、データ自身の整合(件数の内訳の合計 = 全件数、下限だけ)の検査に直す。他にも件数に依存する検査がないか洗う(節ファイルの字数予算 8,000 字など)。(b) 手元で `node scripts/build-layer-index.ts` → `build-search-index.ts` → `build-genkan.ts` を通し、`npm test` が通ることを確かめる。(c) 週次更新を `workflow_dispatch` で一度動かして確かめる(リポジトリ設定の PR 作成の許可も要確認)。
+- 実機測定(2026-11)の結果は、まだリポジトリに無い(`data/field/` は無い)。測定したか、ユーザーに確認する。
